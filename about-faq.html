@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>About &amp; FAQ — Affinity Mold Testing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#2E6B4E',
+        'on-success': '#FFFFFF',
+        'light-primary': '#953419',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B54B2E',
+        'light-on-primary-container': '#FFEBE6',
+        'light-secondary': '#346664',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B5EAE6',
+        'light-on-secondary-container': '#194E4D',
+        'light-tertiary': '#005D6B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E5E2DE',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423D',
+        'light-outline': '#705953',
+        'light-outline-variant': '#DEC0B9',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'dark-primary': '#FFB5A1',
+        'dark-on-primary': '#601300',
+        'dark-primary-container': '#B54B2E',
+        'dark-on-primary-container': '#FFEBE6',
+        'dark-secondary': '#9CD0CD',
+        'dark-on-secondary': '#003735',
+        'dark-secondary-container': '#1C514F',
+        'dark-on-secondary-container': '#B8ECE9',
+        'dark-tertiary': '#7CD3E7',
+        'dark-on-tertiary': '#00363F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423D',
+        'dark-on-surface-variant': '#DEC0B9',
+        'dark-outline': '#A58B84',
+        'dark-outline-variant': '#57423D',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm text-light-on-surface shrink-0">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded bg-light-surface-container-lowest border border-light-outline-variant shrink-0 overflow-hidden p-1">
+            <img src="images/logo-mark.png" alt="Affinity Home Inspections" class="w-full h-full object-contain" width="44" height="44">
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Affinity Mold Testing</span>
+            <span class="hidden sm:block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">by Affinity Home Inspections</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="testing-services.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Testing Services</a>
+          <a href="clearance-reports.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Clearance &amp; Reports</a>
+          <a href="pricing-booking.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Pricing</a>
+          <a href="about-faq.html" aria-current="page" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About &amp; FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="tel:+17204549161" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">call</span>
+            <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">(720) 454-9161</span>
+          </a>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="pricing-booking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Book test</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- About Jared -->
+      <section class="max-w-6xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="images/jared-portrait.jpg" alt="Jared LeBlanc, lead inspector at Affinity Home Inspections" class="w-full aspect-square object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Affinity Home Inspections</span>
+            </span>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Built on honest, conflict-free inspections.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              After years of conducting full-home inspections with Affinity Home Inspections, Jared LeBlanc launched dedicated mold and indoor air quality testing so homeowners and buyers could get fast, accredited lab answers without a remediation sales pitch.
+            </p>
+            <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+              <a href="pricing-booking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Schedule with Jared</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+        <div class="max-w-4xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Frequently asked questions
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+              Straight answers on how mold testing works, what to expect on-site, and how results are delivered.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <details open class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <summary class="font-title text-title-md text-light-on-surface cursor-pointer list-none flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="title-md">Do you also perform mold removal or remediation?</span>
+                <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-md" data-design-text-token="body-md">
+                No. We strictly perform inspections, moisture mapping, and accredited lab sampling. That separation guarantees our findings are 100% objective.
+              </p>
+            </details>
+
+            <details class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <summary class="font-title text-title-md text-light-on-surface cursor-pointer list-none flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="title-md">How should we prepare the home before air sampling?</span>
+                <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-md" data-design-text-token="body-md">
+                Keep exterior doors and windows closed for at least 12 hours prior to testing, and avoid running whole-house fans or vacuuming right before Jared arrives so baseline air readings stay accurate.
+              </p>
+            </details>
+
+            <details class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <summary class="font-title text-title-md text-light-on-surface cursor-pointer list-none flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="title-md">How fast do we get the lab report for a real estate closing?</span>
+                <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-md" data-design-text-token="body-md">
+                Standard turnaround is 48 hours from sampling, with 24-hour rush lab processing available when you are on a tight inspection contingency deadline.
+              </p>
+            </details>
+
+            <details class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <summary class="font-title text-title-md text-light-on-surface cursor-pointer list-none flex items-center justify-between gap-gutter-md">
+                <span data-design-text-token="title-md">Can you bundle a full home inspection with mold testing?</span>
+                <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-md" data-design-text-token="body-md">
+                Yes—since we operate alongside Affinity Home Inspections, Jared can perform both in a single visit and save you an extra trip.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Affinity Mold Testing</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Independent mold &amp; indoor air quality testing · A division of Affinity Home Inspections LLC</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">2453 Leafdale Circle, Castle Rock, CO 80109</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Serving Denver, Aurora, Castle Rock, Monument, the Colorado Springs area, and Greeley</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="tel:+17204549161" class="font-mono text-mono-md text-light-primary tabular-nums hover:underline" data-design-text-token="mono-md">(720) 454-9161</a>
+          <a href="mailto:jaredleblanc@msn.com" class="font-body text-body-md text-light-primary hover:underline">jaredleblanc@msn.com</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
